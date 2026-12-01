@@ -1,0 +1,7 @@
+NFL tracking data was provided by the National Football League's Next Gen Stats team for NFL Big Data Bowl 2026 - Prediction.
+
+The source data page identifies the license as Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+License: https://creativecommons.org/licenses/by-nc/4.0/
+Source: https://www.kaggle.com/competitions/nfl-big-data-bowl-2026-prediction/data
+
+The 36 training CSV files are reproduced without changes. Official test files are not included.

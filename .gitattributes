@@ -1,0 +1,2 @@
+*.csv filter=lfs diff=lfs merge=lfs -text
+/data.tar.zst filter=lfs diff=lfs merge=lfs -text
